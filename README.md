@@ -1,5 +1,5 @@
 # Customer-Streaming-Behavior-Subscription-Analytics
-Executive Summary
+
 This project delivers an end-to-end data analytics solution evaluating viewer engagement, content preferences, and subscription retention for a streaming service. Processing a dataset with Netflix-style subscription metrics, the pipeline leverages Python (Pandas, NumPy) for data cleaning, core SQL for foundational queries, and Power BI for dynamic visualization. The final dashboard offers interactive monitoring of churn risk, top-performing genres, and device usage patterns.
 
 Tech Stack & Methodology:
