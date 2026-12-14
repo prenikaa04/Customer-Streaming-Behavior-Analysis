@@ -180,7 +180,6 @@ The analysis highlights three immediate actions to strengthen retention and reve
 
 ## 📁 Project Structure
 
-```text
 streaming customer analysis/
 ├── README.md
 ├── Netflix Customers Dashboard.pbix
@@ -188,4 +187,3 @@ streaming customer analysis/
 ├── Netflix_Unclean_Project.xlsx
 ├── Netflix_cleaned.ipynb
 └── netflix_data_analysis.sql
-```[cite: 12]
