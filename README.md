@@ -179,7 +179,7 @@ The analysis highlights three immediate actions to strengthen retention and reve
 3. **Act on engagement dips:** Send timely content recommendations and reminders to users showing lower watch hours, fewer monthly sessions, or reduced downloads.
 
 ## 📁 Project Structure
-```
+```text
 streaming customer analysis/
 ├── README.md
 ├── Netflix Customers Dashboard.pbix
